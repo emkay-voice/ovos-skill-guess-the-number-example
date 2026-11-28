@@ -25,14 +25,14 @@
    "blocks": [
     {
      "type": "emkay_when_said",
-     "id": "%B.drggsA/rGtN6%+:en",
+     "id": "]47?-Jo+[6h;$Qlxe7S*",
      "x": 30,
      "y": 30,
      "inputs": {
       "SENTENCES": {
        "block": {
         "type": "emkay_sentence",
-        "id": "@v044aTc/$uW@[ft@g$*",
+        "id": ")+i)bN^u#:+BY{M5*LAj",
         "data": "{\"en-US\": \"let's play guess the number\", \"da-DK\": \"lad os spille gæt et tal\", \"de-DE\": \"lass uns zahlen raten spielen\", \"nl-NL\": \"laten we getallen raden\", \"fr-FR\": \"jouons à deviner le nombre\", \"es-ES\": \"juguemos a adivinar el número\", \"it-IT\": \"giochiamo a indovina il numero\", \"pt-BR\": \"vamos jogar adivinhe o número\", \"pt-PT\": \"vamos jogar a adivinhar o número\", \"ca-ES\": \"juguem a endevinar el nombre\", \"gl-ES\": \"xoguemos a adiviñar o número\", \"eu-ES\": \"jolastu dezagun zenbakia asmatzen\"}",
         "fields": {
          "TEXT": "let's play guess the number"
@@ -40,7 +40,7 @@
         "next": {
          "block": {
           "type": "emkay_sentence",
-          "id": "3KnH(=`nDkI@bI_%?_l8",
+          "id": "cl@j;Vq9!X8Z)NfLFy+:",
           "data": "{\"en-US\": \"guess the number\", \"da-DK\": \"gæt et tal\", \"de-DE\": \"zahlen raten\", \"nl-NL\": \"raad het getal\", \"fr-FR\": \"devine le nombre\", \"es-ES\": \"adivina el número\", \"it-IT\": \"indovina il numero\", \"pt-BR\": \"adivinhe o número\", \"pt-PT\": \"adivinha o número\", \"ca-ES\": \"endevina el nombre\", \"gl-ES\": \"adiviña o número\", \"eu-ES\": \"asmatu zenbakia\"}",
           "fields": {
            "TEXT": "guess the number"
@@ -52,7 +52,7 @@
       "DO": {
        "block": {
         "type": "variables_set",
-        "id": ";E0ZNK{F#3wt*diYPc[b",
+        "id": "F1UVa}b}`liICOS)~1_U",
         "fields": {
          "VAR": {
           "id": "v_number"
@@ -62,12 +62,12 @@
          "VALUE": {
           "block": {
            "type": "math_random_int",
-           "id": "CNVGi7`).0D*)zLGtGcc",
+           "id": "yh;A@SL@x_I}7KmB=cs7",
            "inputs": {
             "FROM": {
              "block": {
               "type": "math_number",
-              "id": "LIE8rCw[JV1ES{K_0Jwx",
+              "id": "M~Fik-ifLjk8[1T;A80V",
               "fields": {
                "NUM": 1
               }
@@ -76,7 +76,7 @@
             "TO": {
              "block": {
               "type": "math_number",
-              "id": "cx]G)TfVi~gNZ)/yFTO]",
+              "id": "3:T^+]Ea:}zWLcym6M1n",
               "fields": {
                "NUM": 10
               }
@@ -89,7 +89,7 @@
         "next": {
          "block": {
           "type": "variables_set",
-          "id": "H#BbmELZ~mEnE?;*pc-W",
+          "id": "*(iQB4WylJm:#mB,F?uj",
           "fields": {
            "VAR": {
             "id": "v_guess"
@@ -99,7 +99,7 @@
            "VALUE": {
             "block": {
              "type": "math_number",
-             "id": "ss@I0w={CUEd{3@(y`#,",
+             "id": "*C!MmfzP*X{pV3i_|r;j",
              "fields": {
               "NUM": 0
              }
@@ -109,7 +109,7 @@
           "next": {
            "block": {
             "type": "variables_set",
-            "id": "g12]x0=kTK$alxIa@zNl",
+            "id": "!65ye,e9}R;*LkFU@3ml",
             "fields": {
              "VAR": {
               "id": "v_tries"
@@ -119,7 +119,7 @@
              "VALUE": {
               "block": {
                "type": "math_number",
-               "id": "Q@TXdIWgQwuhv8bJ4TK,",
+               "id": "Ga|kg2#-4?+}HhOTE{##",
                "fields": {
                 "NUM": 0
                }
@@ -129,7 +129,7 @@
             "next": {
              "block": {
               "type": "emkay_say",
-              "id": "%-H*SZLWk;ATMay{#c;/",
+              "id": "7}ySL-(Nhl0aN!uN.fR?",
               "data": "{\"en-US\": \"I'm thinking of a number from one to ten. You get five guesses.\", \"da-DK\": \"Jeg tænker på et tal fra et til ti. Du får fem gæt.\", \"de-DE\": \"Ich denke an eine Zahl von eins bis zehn. Du hast fünf Versuche.\", \"nl-NL\": \"Ik denk aan een getal van een tot tien. Je mag vijf keer raden.\", \"fr-FR\": \"Je pense à un nombre entre un et dix. Tu as cinq essais.\", \"es-ES\": \"Estoy pensando en un número del uno al diez. Tienes cinco intentos.\", \"it-IT\": \"Sto pensando a un numero da uno a dieci. Hai cinque tentativi.\", \"pt-BR\": \"Estou pensando num número de um a dez. Você tem cinco chances.\", \"pt-PT\": \"Estou a pensar num número de um a dez. Tens cinco tentativas.\", \"ca-ES\": \"Penso en un nombre de l'u al deu. Tens cinc intents.\", \"gl-ES\": \"Estou pensando nun número do un ao dez. Tes cinco intentos.\", \"eu-ES\": \"Batetik hamarrera bitarteko zenbaki batean pentsatzen ari naiz. Bost aukera dituzu.\"}",
               "fields": {
                "TEXT": "I'm thinking of a number from one to ten. You get five guesses."
@@ -137,7 +137,7 @@
               "next": {
                "block": {
                 "type": "controls_whileUntil",
-                "id": "QO2]E*M-^Aj?KN,mxGo*",
+                "id": "5[[SDzf%nqTJlEFcA(iA",
                 "fields": {
                  "MODE": "WHILE"
                 },
@@ -145,7 +145,7 @@
                  "BOOL": {
                   "block": {
                    "type": "logic_operation",
-                   "id": "+J:#S4-mpiVkm3#?%:oH",
+                   "id": "kz+KGh3A@6t9%jExne}Z",
                    "fields": {
                     "OP": "AND"
                    },
@@ -153,7 +153,7 @@
                     "A": {
                      "block": {
                       "type": "logic_compare",
-                      "id": "gjxZ:Fy?:fWK%:2)p9HE",
+                      "id": "M,J4yJe$O~km]cC*bj7K",
                       "fields": {
                        "OP": "NEQ"
                       },
@@ -161,7 +161,7 @@
                        "A": {
                         "block": {
                          "type": "variables_get",
-                         "id": "H1nLP{:76,N|rnyQ;K,z",
+                         "id": "6OZKhA4cBfjr;fW^1yef",
                          "fields": {
                           "VAR": {
                            "id": "v_guess"
@@ -172,7 +172,7 @@
                        "B": {
                         "block": {
                          "type": "variables_get",
-                         "id": "hh.Qm*[|qgzI`-VD}KxU",
+                         "id": "!$uoCH6-30!ONB:auW@a",
                          "fields": {
                           "VAR": {
                            "id": "v_number"
@@ -186,7 +186,7 @@
                     "B": {
                      "block": {
                       "type": "logic_compare",
-                      "id": "HDU:T{?]|E7K*DAm1g.V",
+                      "id": "F@BkwK7FJbF;R?_7ru7]",
                       "fields": {
                        "OP": "LT"
                       },
@@ -194,7 +194,7 @@
                        "A": {
                         "block": {
                          "type": "variables_get",
-                         "id": "P@ZThy}J=~%t@#Yd/ao9",
+                         "id": "BxI/0V/+=/*Vmt;aSfs!",
                          "fields": {
                           "VAR": {
                            "id": "v_tries"
@@ -205,7 +205,7 @@
                        "B": {
                         "block": {
                          "type": "math_number",
-                         "id": "2b%zZO=B{f6GkK)yT+d~",
+                         "id": "lp3ul~|Kr@qkPHcFxRq:",
                          "fields": {
                           "NUM": 5
                          }
@@ -220,7 +220,7 @@
                  "DO": {
                   "block": {
                    "type": "emkay_ask",
-                   "id": "=ow:XF`^4+US@aJkmGgt",
+                   "id": "mVK-)29u_x`.CMK^(W4(",
                    "data": "{\"en-US\": \"What's your guess?\", \"da-DK\": \"Hvad gætter du på?\", \"de-DE\": \"Was rätst du?\", \"nl-NL\": \"Wat is je gok?\", \"fr-FR\": \"Quel est ton nombre ?\", \"es-ES\": \"¿Qué número dices?\", \"it-IT\": \"Che numero dici?\", \"pt-BR\": \"Qual é o seu palpite?\", \"pt-PT\": \"Qual é o teu palpite?\", \"ca-ES\": \"Quin nombre dius?\", \"gl-ES\": \"Que número dis?\", \"eu-ES\": \"Zein zenbaki esango duzu?\"}",
                    "fields": {
                     "TEXT": "What's your guess?",
@@ -231,7 +231,7 @@
                    "next": {
                     "block": {
                      "type": "variables_set",
-                     "id": ",K(_rrZFP*`3gE;?}YZD",
+                     "id": "~f-4Nk|^YS/6AgUV0@Rp",
                      "fields": {
                       "VAR": {
                        "id": "v_guess"
@@ -241,12 +241,12 @@
                       "VALUE": {
                        "block": {
                         "type": "emkay_number_in",
-                        "id": "th^djqx(K4(0H*ajlk.y",
+                        "id": "v;0+B+:8FrAfS@X7e-t7",
                         "inputs": {
                          "TEXT": {
                           "block": {
                            "type": "variables_get",
-                           "id": "Kl#O9cl5{RbZ;nox_Zz-",
+                           "id": "~X6)d#36w#mnDc8Ps2el",
                            "fields": {
                             "VAR": {
                              "id": "v_answer"
@@ -261,7 +261,7 @@
                      "next": {
                       "block": {
                        "type": "math_change",
-                       "id": "aU=g%f:x!@(x=dxtEXu3",
+                       "id": "qzLN@3K=qkE^$G)_ba)*",
                        "fields": {
                         "VAR": {
                          "id": "v_tries"
@@ -271,7 +271,7 @@
                         "DELTA": {
                          "block": {
                           "type": "math_number",
-                          "id": "h.WWe9B+/9cL=~~X[dj6",
+                          "id": "fQrIaix`0Fl]B+q=B#kH",
                           "fields": {
                            "NUM": 1
                           }
@@ -281,7 +281,7 @@
                        "next": {
                         "block": {
                          "type": "controls_if",
-                         "id": "Se~c=C^`-|1hBqY05zL6",
+                         "id": "i]M`+62ZZ(e:`2x.)~w4",
                          "extraState": {
                           "elseIfCount": 1
                          },
@@ -289,7 +289,7 @@
                           "IF0": {
                            "block": {
                             "type": "logic_compare",
-                            "id": "+OyEqS4LcV?RHc8!M*H_",
+                            "id": "j5ouvvgqw2`df7y1i[ar",
                             "fields": {
                              "OP": "LT"
                             },
@@ -297,7 +297,7 @@
                              "A": {
                               "block": {
                                "type": "variables_get",
-                               "id": "YCQ`IoDO66:K?_gfe8wm",
+                               "id": "]15rhR)ve1V90`l054AM",
                                "fields": {
                                 "VAR": {
                                  "id": "v_guess"
@@ -308,7 +308,7 @@
                              "B": {
                               "block": {
                                "type": "variables_get",
-                               "id": "N6.3}?B,K(t_L7=*YR[`",
+                               "id": "!7Y=01.ZZO]ZfZ.zF*$)",
                                "fields": {
                                 "VAR": {
                                  "id": "v_number"
@@ -322,7 +322,7 @@
                           "DO0": {
                            "block": {
                             "type": "emkay_say",
-                            "id": "*=vTyBduoxGcXoBaiDKa",
+                            "id": "QB9S{z8E[(s:6OT7T.q;",
                             "data": "{\"en-US\": \"Higher!\", \"da-DK\": \"Højere!\", \"de-DE\": \"Höher!\", \"nl-NL\": \"Hoger!\", \"fr-FR\": \"Plus haut !\", \"es-ES\": \"¡Más alto!\", \"it-IT\": \"Più alto!\", \"pt-BR\": \"Mais alto!\", \"pt-PT\": \"Mais alto!\", \"ca-ES\": \"Més alt!\", \"gl-ES\": \"Máis alto!\", \"eu-ES\": \"Handiagoa!\"}",
                             "fields": {
                              "TEXT": "Higher!"
@@ -332,7 +332,7 @@
                           "IF1": {
                            "block": {
                             "type": "logic_compare",
-                            "id": "zAfzlVQ#V$[]KKxSaC~6",
+                            "id": "k`DfILz[C`otc6w0O@P5",
                             "fields": {
                              "OP": "GT"
                             },
@@ -340,7 +340,7 @@
                              "A": {
                               "block": {
                                "type": "variables_get",
-                               "id": "8H3y:Mk|IOKZI7n*1^S{",
+                               "id": "CIi{5;pONB0))l=zN.]p",
                                "fields": {
                                 "VAR": {
                                  "id": "v_guess"
@@ -351,7 +351,7 @@
                              "B": {
                               "block": {
                                "type": "variables_get",
-                               "id": "j#mO-IbzX8l{|7ct92$4",
+                               "id": "r!f[0P~WKAX`}cd8PCFQ",
                                "fields": {
                                 "VAR": {
                                  "id": "v_number"
@@ -365,7 +365,7 @@
                           "DO1": {
                            "block": {
                             "type": "emkay_say",
-                            "id": "p|!8(cnk+k/=mT*QhPRh",
+                            "id": "~*L7:A-JbhU=v8A.JPSX",
                             "data": "{\"en-US\": \"Lower!\", \"da-DK\": \"Lavere!\", \"de-DE\": \"Niedriger!\", \"nl-NL\": \"Lager!\", \"fr-FR\": \"Plus bas !\", \"es-ES\": \"¡Más bajo!\", \"it-IT\": \"Più basso!\", \"pt-BR\": \"Mais baixo!\", \"pt-PT\": \"Mais baixo!\", \"ca-ES\": \"Més baix!\", \"gl-ES\": \"Máis baixo!\", \"eu-ES\": \"Txikiagoa!\"}",
                             "fields": {
                              "TEXT": "Lower!"
@@ -385,7 +385,7 @@
                 "next": {
                  "block": {
                   "type": "controls_if",
-                  "id": "NguE)^,:6FTT-DW@0%HI",
+                  "id": ".vyeKJNQ1ExJ0IwkQBse",
                   "extraState": {
                    "hasElse": true
                   },
@@ -393,7 +393,7 @@
                    "IF0": {
                     "block": {
                      "type": "logic_compare",
-                     "id": "Gs{34_)Bn2=Uun.Tu:!8",
+                     "id": "9h1@^wU6Q5Z??Dw^3$V~",
                      "fields": {
                       "OP": "EQ"
                      },
@@ -401,7 +401,7 @@
                       "A": {
                        "block": {
                         "type": "variables_get",
-                        "id": "lK`|4k#C0[qK{V`JX=/*",
+                        "id": ")XOHKz!|?!-KBFKs=qWu",
                         "fields": {
                          "VAR": {
                           "id": "v_guess"
@@ -412,7 +412,7 @@
                       "B": {
                        "block": {
                         "type": "variables_get",
-                        "id": "Lfm{fq=$K8]?gx#%V[29",
+                        "id": "6?Mxo`ZH/Z9]ZnbYX}EI",
                         "fields": {
                          "VAR": {
                           "id": "v_number"
@@ -426,7 +426,7 @@
                    "DO0": {
                     "block": {
                      "type": "emkay_say",
-                     "id": "2.j=6b4#;77.~*^2wkq!",
+                     "id": "tZ$koEAFc|N=$U!r79,}",
                      "data": "{\"en-US\": \"Yes! It was {number}. You used {tries} guesses.\", \"da-DK\": \"Ja! Det var {number}. Du brugte {tries} gæt.\", \"de-DE\": \"Ja! Es war {number}. Du hast {tries} Versuche gebraucht.\", \"nl-NL\": \"Ja! Het was {number}. Je had {tries} gokken nodig.\", \"fr-FR\": \"Oui ! C'était {number}. Tu as utilisé {tries} essais.\", \"es-ES\": \"¡Sí! Era el {number}. Has usado {tries} intentos.\", \"it-IT\": \"Sì! Era {number}. Hai usato {tries} tentativi.\", \"pt-BR\": \"Sim! Era {number}. Você usou {tries} palpites.\", \"pt-PT\": \"Sim! Era {number}. Usaste {tries} tentativas.\", \"ca-ES\": \"Sí! Era el {number}. Has fet servir {tries} intents.\", \"gl-ES\": \"Si! Era o {number}. Usaches {tries} intentos.\", \"eu-ES\": \"Bai! {number} zen. {tries} aukera erabili dituzu.\"}",
                      "fields": {
                       "TEXT": "Yes! It was {number}. You used {tries} guesses."
@@ -436,7 +436,7 @@
                    "ELSE": {
                     "block": {
                      "type": "emkay_say",
-                     "id": "l)dca9K1qAnz,apG+m:c",
+                     "id": "fl?}F1I@5Wg#3P!{i#Xc",
                      "data": "{\"en-US\": \"It was {number}. Another time!\", \"da-DK\": \"Det var {number}. En anden gang!\", \"de-DE\": \"Es war {number}. Nächstes Mal!\", \"nl-NL\": \"Het was {number}. Een andere keer!\", \"fr-FR\": \"C'était {number}. Une autre fois !\", \"es-ES\": \"Era el {number}. ¡Otra vez será!\", \"it-IT\": \"Era {number}. Sarà per un'altra volta!\", \"pt-BR\": \"Era {number}. Fica para a próxima!\", \"pt-PT\": \"Era {number}. Fica para a próxima!\", \"ca-ES\": \"Era el {number}. Una altra vegada serà!\", \"gl-ES\": \"Era o {number}. Outra vez será!\", \"eu-ES\": \"{number} zen. Beste batean izango da!\"}",
                      "fields": {
                       "TEXT": "It was {number}. Another time!"
