@@ -1,0 +1,7 @@
+{
+  "name": "Guess the number",
+  "description": "Say “guess the number”: Emkay thinks of a number from one to ten and says higher or lower. Five guesses – a loop that waits for an answer each time.",
+  "examples": [
+    "juguem a endevinar el nombre"
+  ]
+}

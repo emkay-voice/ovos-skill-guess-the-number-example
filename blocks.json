@@ -1,0 +1,482 @@
+{
+ "emkayBlocks": 1,
+ "title": "Guess the number",
+ "author": "emkay-voice",
+ "description": "Say “guess the number”: Emkay thinks of a number from one to ten and says higher or lower. Five guesses – a loop that waits for an answer each time.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [],
+ "skillId": "ovos-skill-guess-the-number-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_when_said",
+     "id": "%B.drggsA/rGtN6%+:en",
+     "x": 30,
+     "y": 30,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "@v044aTc/$uW@[ft@g$*",
+        "data": "{\"en-US\": \"let's play guess the number\", \"da-DK\": \"lad os spille gæt et tal\", \"de-DE\": \"lass uns zahlen raten spielen\", \"nl-NL\": \"laten we getallen raden\", \"fr-FR\": \"jouons à deviner le nombre\", \"es-ES\": \"juguemos a adivinar el número\", \"it-IT\": \"giochiamo a indovina il numero\", \"pt-BR\": \"vamos jogar adivinhe o número\", \"pt-PT\": \"vamos jogar a adivinhar o número\", \"ca-ES\": \"juguem a endevinar el nombre\", \"gl-ES\": \"xoguemos a adiviñar o número\", \"eu-ES\": \"jolastu dezagun zenbakia asmatzen\"}",
+        "fields": {
+         "TEXT": "let's play guess the number"
+        },
+        "next": {
+         "block": {
+          "type": "emkay_sentence",
+          "id": "3KnH(=`nDkI@bI_%?_l8",
+          "data": "{\"en-US\": \"guess the number\", \"da-DK\": \"gæt et tal\", \"de-DE\": \"zahlen raten\", \"nl-NL\": \"raad het getal\", \"fr-FR\": \"devine le nombre\", \"es-ES\": \"adivina el número\", \"it-IT\": \"indovina il numero\", \"pt-BR\": \"adivinhe o número\", \"pt-PT\": \"adivinha o número\", \"ca-ES\": \"endevina el nombre\", \"gl-ES\": \"adiviña o número\", \"eu-ES\": \"asmatu zenbakia\"}",
+          "fields": {
+           "TEXT": "guess the number"
+          }
+         }
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "variables_set",
+        "id": ";E0ZNK{F#3wt*diYPc[b",
+        "fields": {
+         "VAR": {
+          "id": "v_number"
+         }
+        },
+        "inputs": {
+         "VALUE": {
+          "block": {
+           "type": "math_random_int",
+           "id": "CNVGi7`).0D*)zLGtGcc",
+           "inputs": {
+            "FROM": {
+             "block": {
+              "type": "math_number",
+              "id": "LIE8rCw[JV1ES{K_0Jwx",
+              "fields": {
+               "NUM": 1
+              }
+             }
+            },
+            "TO": {
+             "block": {
+              "type": "math_number",
+              "id": "cx]G)TfVi~gNZ)/yFTO]",
+              "fields": {
+               "NUM": 10
+              }
+             }
+            }
+           }
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "variables_set",
+          "id": "H#BbmELZ~mEnE?;*pc-W",
+          "fields": {
+           "VAR": {
+            "id": "v_guess"
+           }
+          },
+          "inputs": {
+           "VALUE": {
+            "block": {
+             "type": "math_number",
+             "id": "ss@I0w={CUEd{3@(y`#,",
+             "fields": {
+              "NUM": 0
+             }
+            }
+           }
+          },
+          "next": {
+           "block": {
+            "type": "variables_set",
+            "id": "g12]x0=kTK$alxIa@zNl",
+            "fields": {
+             "VAR": {
+              "id": "v_tries"
+             }
+            },
+            "inputs": {
+             "VALUE": {
+              "block": {
+               "type": "math_number",
+               "id": "Q@TXdIWgQwuhv8bJ4TK,",
+               "fields": {
+                "NUM": 0
+               }
+              }
+             }
+            },
+            "next": {
+             "block": {
+              "type": "emkay_say",
+              "id": "%-H*SZLWk;ATMay{#c;/",
+              "data": "{\"en-US\": \"I'm thinking of a number from one to ten. You get five guesses.\", \"da-DK\": \"Jeg tænker på et tal fra et til ti. Du får fem gæt.\", \"de-DE\": \"Ich denke an eine Zahl von eins bis zehn. Du hast fünf Versuche.\", \"nl-NL\": \"Ik denk aan een getal van een tot tien. Je mag vijf keer raden.\", \"fr-FR\": \"Je pense à un nombre entre un et dix. Tu as cinq essais.\", \"es-ES\": \"Estoy pensando en un número del uno al diez. Tienes cinco intentos.\", \"it-IT\": \"Sto pensando a un numero da uno a dieci. Hai cinque tentativi.\", \"pt-BR\": \"Estou pensando num número de um a dez. Você tem cinco chances.\", \"pt-PT\": \"Estou a pensar num número de um a dez. Tens cinco tentativas.\", \"ca-ES\": \"Penso en un nombre de l'u al deu. Tens cinc intents.\", \"gl-ES\": \"Estou pensando nun número do un ao dez. Tes cinco intentos.\", \"eu-ES\": \"Batetik hamarrera bitarteko zenbaki batean pentsatzen ari naiz. Bost aukera dituzu.\"}",
+              "fields": {
+               "TEXT": "I'm thinking of a number from one to ten. You get five guesses."
+              },
+              "next": {
+               "block": {
+                "type": "controls_whileUntil",
+                "id": "QO2]E*M-^Aj?KN,mxGo*",
+                "fields": {
+                 "MODE": "WHILE"
+                },
+                "inputs": {
+                 "BOOL": {
+                  "block": {
+                   "type": "logic_operation",
+                   "id": "+J:#S4-mpiVkm3#?%:oH",
+                   "fields": {
+                    "OP": "AND"
+                   },
+                   "inputs": {
+                    "A": {
+                     "block": {
+                      "type": "logic_compare",
+                      "id": "gjxZ:Fy?:fWK%:2)p9HE",
+                      "fields": {
+                       "OP": "NEQ"
+                      },
+                      "inputs": {
+                       "A": {
+                        "block": {
+                         "type": "variables_get",
+                         "id": "H1nLP{:76,N|rnyQ;K,z",
+                         "fields": {
+                          "VAR": {
+                           "id": "v_guess"
+                          }
+                         }
+                        }
+                       },
+                       "B": {
+                        "block": {
+                         "type": "variables_get",
+                         "id": "hh.Qm*[|qgzI`-VD}KxU",
+                         "fields": {
+                          "VAR": {
+                           "id": "v_number"
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    },
+                    "B": {
+                     "block": {
+                      "type": "logic_compare",
+                      "id": "HDU:T{?]|E7K*DAm1g.V",
+                      "fields": {
+                       "OP": "LT"
+                      },
+                      "inputs": {
+                       "A": {
+                        "block": {
+                         "type": "variables_get",
+                         "id": "P@ZThy}J=~%t@#Yd/ao9",
+                         "fields": {
+                          "VAR": {
+                           "id": "v_tries"
+                          }
+                         }
+                        }
+                       },
+                       "B": {
+                        "block": {
+                         "type": "math_number",
+                         "id": "2b%zZO=B{f6GkK)yT+d~",
+                         "fields": {
+                          "NUM": 5
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 },
+                 "DO": {
+                  "block": {
+                   "type": "emkay_ask",
+                   "id": "=ow:XF`^4+US@aJkmGgt",
+                   "data": "{\"en-US\": \"What's your guess?\", \"da-DK\": \"Hvad gætter du på?\", \"de-DE\": \"Was rätst du?\", \"nl-NL\": \"Wat is je gok?\", \"fr-FR\": \"Quel est ton nombre ?\", \"es-ES\": \"¿Qué número dices?\", \"it-IT\": \"Che numero dici?\", \"pt-BR\": \"Qual é o seu palpite?\", \"pt-PT\": \"Qual é o teu palpite?\", \"ca-ES\": \"Quin nombre dius?\", \"gl-ES\": \"Que número dis?\", \"eu-ES\": \"Zein zenbaki esango duzu?\"}",
+                   "fields": {
+                    "TEXT": "What's your guess?",
+                    "VAR": {
+                     "id": "v_answer"
+                    }
+                   },
+                   "next": {
+                    "block": {
+                     "type": "variables_set",
+                     "id": ",K(_rrZFP*`3gE;?}YZD",
+                     "fields": {
+                      "VAR": {
+                       "id": "v_guess"
+                      }
+                     },
+                     "inputs": {
+                      "VALUE": {
+                       "block": {
+                        "type": "emkay_number_in",
+                        "id": "th^djqx(K4(0H*ajlk.y",
+                        "inputs": {
+                         "TEXT": {
+                          "block": {
+                           "type": "variables_get",
+                           "id": "Kl#O9cl5{RbZ;nox_Zz-",
+                           "fields": {
+                            "VAR": {
+                             "id": "v_answer"
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     },
+                     "next": {
+                      "block": {
+                       "type": "math_change",
+                       "id": "aU=g%f:x!@(x=dxtEXu3",
+                       "fields": {
+                        "VAR": {
+                         "id": "v_tries"
+                        }
+                       },
+                       "inputs": {
+                        "DELTA": {
+                         "block": {
+                          "type": "math_number",
+                          "id": "h.WWe9B+/9cL=~~X[dj6",
+                          "fields": {
+                           "NUM": 1
+                          }
+                         }
+                        }
+                       },
+                       "next": {
+                        "block": {
+                         "type": "controls_if",
+                         "id": "Se~c=C^`-|1hBqY05zL6",
+                         "extraState": {
+                          "elseIfCount": 1
+                         },
+                         "inputs": {
+                          "IF0": {
+                           "block": {
+                            "type": "logic_compare",
+                            "id": "+OyEqS4LcV?RHc8!M*H_",
+                            "fields": {
+                             "OP": "LT"
+                            },
+                            "inputs": {
+                             "A": {
+                              "block": {
+                               "type": "variables_get",
+                               "id": "YCQ`IoDO66:K?_gfe8wm",
+                               "fields": {
+                                "VAR": {
+                                 "id": "v_guess"
+                                }
+                               }
+                              }
+                             },
+                             "B": {
+                              "block": {
+                               "type": "variables_get",
+                               "id": "N6.3}?B,K(t_L7=*YR[`",
+                               "fields": {
+                                "VAR": {
+                                 "id": "v_number"
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          },
+                          "DO0": {
+                           "block": {
+                            "type": "emkay_say",
+                            "id": "*=vTyBduoxGcXoBaiDKa",
+                            "data": "{\"en-US\": \"Higher!\", \"da-DK\": \"Højere!\", \"de-DE\": \"Höher!\", \"nl-NL\": \"Hoger!\", \"fr-FR\": \"Plus haut !\", \"es-ES\": \"¡Más alto!\", \"it-IT\": \"Più alto!\", \"pt-BR\": \"Mais alto!\", \"pt-PT\": \"Mais alto!\", \"ca-ES\": \"Més alt!\", \"gl-ES\": \"Máis alto!\", \"eu-ES\": \"Handiagoa!\"}",
+                            "fields": {
+                             "TEXT": "Higher!"
+                            }
+                           }
+                          },
+                          "IF1": {
+                           "block": {
+                            "type": "logic_compare",
+                            "id": "zAfzlVQ#V$[]KKxSaC~6",
+                            "fields": {
+                             "OP": "GT"
+                            },
+                            "inputs": {
+                             "A": {
+                              "block": {
+                               "type": "variables_get",
+                               "id": "8H3y:Mk|IOKZI7n*1^S{",
+                               "fields": {
+                                "VAR": {
+                                 "id": "v_guess"
+                                }
+                               }
+                              }
+                             },
+                             "B": {
+                              "block": {
+                               "type": "variables_get",
+                               "id": "j#mO-IbzX8l{|7ct92$4",
+                               "fields": {
+                                "VAR": {
+                                 "id": "v_number"
+                                }
+                               }
+                              }
+                             }
+                            }
+                           }
+                          },
+                          "DO1": {
+                           "block": {
+                            "type": "emkay_say",
+                            "id": "p|!8(cnk+k/=mT*QhPRh",
+                            "data": "{\"en-US\": \"Lower!\", \"da-DK\": \"Lavere!\", \"de-DE\": \"Niedriger!\", \"nl-NL\": \"Lager!\", \"fr-FR\": \"Plus bas !\", \"es-ES\": \"¡Más bajo!\", \"it-IT\": \"Più basso!\", \"pt-BR\": \"Mais baixo!\", \"pt-PT\": \"Mais baixo!\", \"ca-ES\": \"Més baix!\", \"gl-ES\": \"Máis baixo!\", \"eu-ES\": \"Txikiagoa!\"}",
+                            "fields": {
+                             "TEXT": "Lower!"
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                },
+                "next": {
+                 "block": {
+                  "type": "controls_if",
+                  "id": "NguE)^,:6FTT-DW@0%HI",
+                  "extraState": {
+                   "hasElse": true
+                  },
+                  "inputs": {
+                   "IF0": {
+                    "block": {
+                     "type": "logic_compare",
+                     "id": "Gs{34_)Bn2=Uun.Tu:!8",
+                     "fields": {
+                      "OP": "EQ"
+                     },
+                     "inputs": {
+                      "A": {
+                       "block": {
+                        "type": "variables_get",
+                        "id": "lK`|4k#C0[qK{V`JX=/*",
+                        "fields": {
+                         "VAR": {
+                          "id": "v_guess"
+                         }
+                        }
+                       }
+                      },
+                      "B": {
+                       "block": {
+                        "type": "variables_get",
+                        "id": "Lfm{fq=$K8]?gx#%V[29",
+                        "fields": {
+                         "VAR": {
+                          "id": "v_number"
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   },
+                   "DO0": {
+                    "block": {
+                     "type": "emkay_say",
+                     "id": "2.j=6b4#;77.~*^2wkq!",
+                     "data": "{\"en-US\": \"Yes! It was {number}. You used {tries} guesses.\", \"da-DK\": \"Ja! Det var {number}. Du brugte {tries} gæt.\", \"de-DE\": \"Ja! Es war {number}. Du hast {tries} Versuche gebraucht.\", \"nl-NL\": \"Ja! Het was {number}. Je had {tries} gokken nodig.\", \"fr-FR\": \"Oui ! C'était {number}. Tu as utilisé {tries} essais.\", \"es-ES\": \"¡Sí! Era el {number}. Has usado {tries} intentos.\", \"it-IT\": \"Sì! Era {number}. Hai usato {tries} tentativi.\", \"pt-BR\": \"Sim! Era {number}. Você usou {tries} palpites.\", \"pt-PT\": \"Sim! Era {number}. Usaste {tries} tentativas.\", \"ca-ES\": \"Sí! Era el {number}. Has fet servir {tries} intents.\", \"gl-ES\": \"Si! Era o {number}. Usaches {tries} intentos.\", \"eu-ES\": \"Bai! {number} zen. {tries} aukera erabili dituzu.\"}",
+                     "fields": {
+                      "TEXT": "Yes! It was {number}. You used {tries} guesses."
+                     }
+                    }
+                   },
+                   "ELSE": {
+                    "block": {
+                     "type": "emkay_say",
+                     "id": "l)dca9K1qAnz,apG+m:c",
+                     "data": "{\"en-US\": \"It was {number}. Another time!\", \"da-DK\": \"Det var {number}. En anden gang!\", \"de-DE\": \"Es war {number}. Nächstes Mal!\", \"nl-NL\": \"Het was {number}. Een andere keer!\", \"fr-FR\": \"C'était {number}. Une autre fois !\", \"es-ES\": \"Era el {number}. ¡Otra vez será!\", \"it-IT\": \"Era {number}. Sarà per un'altra volta!\", \"pt-BR\": \"Era {number}. Fica para a próxima!\", \"pt-PT\": \"Era {number}. Fica para a próxima!\", \"ca-ES\": \"Era el {number}. Una altra vegada serà!\", \"gl-ES\": \"Era o {number}. Outra vez será!\", \"eu-ES\": \"{number} zen. Beste batean izango da!\"}",
+                     "fields": {
+                      "TEXT": "It was {number}. Another time!"
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  },
+  "variables": [
+   {
+    "name": "number",
+    "id": "v_number"
+   },
+   {
+    "name": "guess",
+    "id": "v_guess"
+   },
+   {
+    "name": "tries",
+    "id": "v_tries"
+   },
+   {
+    "name": "answer",
+    "id": "v_answer"
+   }
+  ]
+ }
+}
