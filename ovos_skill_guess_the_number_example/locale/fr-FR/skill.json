@@ -4,5 +4,5 @@
   "examples": [
     "jouons à deviner le nombre"
   ],
-  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-guess-the-number-example/main/icon.png"
+  "icon": "icon.svg"
 }
