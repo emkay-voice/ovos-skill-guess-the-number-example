@@ -3,5 +3,6 @@
   "description": "Say “guess the number”: Emkay thinks of a number from one to ten and says higher or lower. Five guesses – a loop that waits for an answer each time.",
   "examples": [
     "laten we getallen raden"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-guess-the-number-example/main/icon.png"
 }

@@ -1,4 +1,4 @@
-# Guess the number
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> Guess the number
 
 Say “guess the number”: Emkay thinks of a number from one to ten and says higher or lower. Five guesses – a loop that waits for an answer each time.
 
@@ -21,3 +21,7 @@ Install: `pip install git+https://github.com/emkay-voice/ovos-skill-guess-the-nu
 One of Emkay Blocks' examples – [open it as blocks](https://blocks.emkay.ai/?example=guess), or start your own from it in
 Emkay Code (*Emkay: New skill…*). This repository is made from the example by Emkay Blocks' CI
 ([emkay-voice/blocks](https://github.com/emkay-voice/blocks/blob/main/examples/guess.json)): change it there.
+
+## License
+
+Apache-2.0
