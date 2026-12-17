@@ -15,6 +15,17 @@ def _number_in(skill, text):
     return int(n) if float(n).is_integer() else n
 
 
+def _face_expression(skill, name, seconds):
+    """An expression on Emkay's face for a moment – happy, laughing, a wink … (ovos.face.expression). Inside *Emkay does these expressions* it is one of the steps."""
+    from ovos_bus_client.message import Message
+    step = {"name": name, "seconds": max(0.3, min(30.0, float(seconds or 2)))}
+    building = getattr(skill, "_face_steps_building", None)
+    if building is not None:
+        building.append(step)
+    else:
+        skill.bus.emit(Message("ovos.face.expression", step))
+
+
 class GuessTheNumberSkill(OVOSSkill):
     def initialize(self):
         # the skill's variables: there between sentences while the skill runs
@@ -35,9 +46,13 @@ class GuessTheNumberSkill(OVOSSkill):
             self.tries = (self.tries if isinstance(self.tries, Number) else 0) + 1
             if self.guess < self.number:
                 self.speak_dialog("say_2")
+                _face_expression(self, "look-up", 1)
             elif self.guess > self.number:
                 self.speak_dialog("say_3")
+                _face_expression(self, "look-down", 1)
         if self.guess == self.number:
             self.speak_dialog("say_4", {"number": self.number, "tries": self.tries})
+            _face_expression(self, "laughing", 3)
         else:
             self.speak_dialog("say_5", {"number": self.number})
+            _face_expression(self, "sad", 2)
