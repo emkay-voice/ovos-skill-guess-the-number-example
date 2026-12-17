@@ -27,4 +27,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-guess-the-numbe
 packages = ["ovos_skill_guess_the_number_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_guess_the_number_example = ["locale/**/*"]
+ovos_skill_guess_the_number_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
